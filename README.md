@@ -1,24 +1,27 @@
-# Instruction pour L'installation
+# StudyCar
 
--git clone https://github.com/dr-phil-2004/StudyCar.git
+StudyCar permet aux étudiants de consulter les trajets en bus, de réserver une place et de retrouver leurs réservations.
 
-# Back-end
-- Ouvrir le Depot github dans un editeur de code IntelliJ de preference pour faciliter l'installation de dependance spring boot
-- Taper dans le terminale :
-+  mvn clean compile -U 
-+ docker compose up -d
+## Lancer StudyCar en local
 
-- Appuyez sur le bouton Debug Ainsi vous demarrez le serveur du Back-end
+Installez le JDK 21, Docker avec Compose et Node.js avec npm.
 
-# Front-end
+Depuis la racine du dépôt, démarrez PostgreSQL puis l’API Spring Boot sur le port 8082 avec le wrapper Maven fourni.
 
-Dans le terminale :
+```sh
+docker compose up -d
+sh ./mvnw spring-boot:run
+```
 
--Ouvrez le dossier /frontend: cd frontend
+Dans un second terminal, partez de la racine du dépôt et lancez l’interface React.
 
--tapez la commande d'installation des dépendances: npm install
--Démarrez le serveur: npm start
+```sh
+cd frontend
+npm install
+npm start
+```
 
+Ouvrez [StudyCar](http://localhost:3000) dans votre navigateur.
 
 # ANALYSE RÉTROSPECTIVE & QUESTIONS STRATÉGIQUES
 
